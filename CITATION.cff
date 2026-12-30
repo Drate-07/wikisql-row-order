@@ -3,7 +3,9 @@ message: "If you use this work, please cite it as below."
 title: "Taking the first rows of WikiSQL leaves out most of the dataset"
 type: software
 authors:
-  - name: "Drate-07"
+  - family-names: Anand
+    given-names: Amartya
+    alias: "Drate-07"
     website: "https://github.com/Drate-07"
 version: "1.0.0"
 date-released: "2026-12-31"
