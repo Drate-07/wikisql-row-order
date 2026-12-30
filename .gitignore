@@ -3,3 +3,4 @@ __pycache__/
 .venv/
 scripts/outputs/
 scripts/outputs_v2/
+scripts/outputs_rank/

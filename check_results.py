@@ -14,6 +14,9 @@ GROUPS = [
     ("Random rows, sample 42, 3 seeds", [f"random_sample42_seed{s}" for s in (42, 123, 456)]),
     ("Random rows, 5 samples", [f"random_sample{i}_seed42" for i in (42, 1, 2, 3, 4)]),
 ]
+# The rank test: 3 LoRA ranks, first or random rows, 3 seeds each
+GROUPS += [(f"Rank {rank}, {rows} rows", [f"rank_test/rank{rank}_{rows}_seed{s}" for s in (42, 123, 456)])
+           for rows in ("first", "random") for rank in (8, 16, 32)]
 
 
 def normalize(sql):
