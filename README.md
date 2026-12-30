@@ -1,5 +1,7 @@
 # Taking the first rows of WikiSQL leaves out most of the dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25806426.svg)](https://doi.org/10.5281/zenodo.25806426)
+
 WikiSQL's files are sorted by collection phase: all of phase 1 comes first, then all of phase 2. If you take the first N rows without shuffling, you can end up with phase 1 only. That leaves out most queries that use `<`, `>` or several conditions.
 
 This repo reproduces one result from [How Small Can You Go?](https://arxiv.org/abs/2607.25583) (T5-small, LoRA rank 16) and measures what this row order does to it.
@@ -94,6 +96,12 @@ Shuffle WikiSQL before taking a subset, and state which rows you used:
 ```python
 train = dataset["train"].shuffle(seed=42).select(range(5000))
 ```
+
+## Cite this work
+
+Anand, A. (2026). *Taking the first rows of WikiSQL leaves out most of the dataset*. Zenodo. https://doi.org/10.5281/zenodo.25806426
+
+This DOI always leads to the latest version. Version 1.0.0 is [10.5281/zenodo.25806427](https://doi.org/10.5281/zenodo.25806427).
 
 ## Credits
 
