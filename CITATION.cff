@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Taking the first rows of WikiSQL leaves out most of the dataset"
+type: software
+authors:
+  - name: "Drate-07"
+    website: "https://github.com/Drate-07"
+version: "1.0.0"
+date-released: "2026-12-31"
+license: MIT
+repository-code: "https://github.com/Drate-07/wikisql-row-order"
+abstract: >-
+  WikiSQL's files are sorted by collection phase, so the first N rows can come
+  from phase 1 only. This repo reproduces one result from arXiv 2607.25583
+  (T5-small with LoRA) and measures the effect of that row order. At LoRA ranks
+  8, 16 and 32, training on 5,000 random rows instead of the first 5,000 raises
+  exact match on the full validation set by 7 to 9 points. Prepared with help
+  from Claude, an AI assistant.
+keywords:
+  - WikiSQL
+  - text-to-SQL
+  - LoRA
+  - T5
+  - reproducibility
+references:
+  - type: article
+    title: "How Small Can You Go? A Controlled Study of LoRA Rank, Target Modules, and Quantization Trade-offs for Text-to-SQL on a 60M-Parameter Model"
+    authors:
+      - family-names: Rathor
+        given-names: "Mahendra Singh"
+      - family-names: Azzam
+        given-names: Anagheem
+    url: "https://arxiv.org/abs/2607.25583"
